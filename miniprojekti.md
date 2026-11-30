@@ -42,7 +42,8 @@ Ratkaisu on idempotentti, joten playbook voidaan suorittaa useita kertoja ilman 
 
 ## Projektin rakenne
 
-jotain
+<img width="245" height="178" alt="image" src="https://github.com/user-attachments/assets/a9dda697-abcb-4e2a-a3f8-404241224374" />
+
 
 ## Käyttöönotto
 
