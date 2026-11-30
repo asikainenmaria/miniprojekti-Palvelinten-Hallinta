@@ -55,9 +55,13 @@ Asenna Ansible:
 
 `sudo apt install ansible -y`
 
-Siirry projektihakemistoon:
+## Kloonaa repository Debianille
 
-`cd caddy-miniprojekti`
+`git clone https://github.com/NIMI/miniprojekti-Palvelinten-Hallinta-Tero-Karvinen.git`
+
+## Siirry kansioon
+
+`cd miniprojekti-Palvelinten-Hallinta-Tero-Karvinen`
 
 Suorita playbook:
 
