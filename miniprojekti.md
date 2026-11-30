@@ -51,20 +51,21 @@ Projekti on tarkoitettu Debian 13 (Trixie) -järjestelmälle.
 
 Asenna Ansible:
 
-`sudo apt update`
+`sudo apt update`  
+
 `sudo apt install ansible -y`
 
 Siirry projektihakemistoon:
 
-cd caddy-miniprojekti
+`cd caddy-miniprojekti`
 
 Suorita playbook:
 
-ansible-playbook -i inventory site.yml --ask-become-pass
+`ansible-playbook -i inventory site.yml --ask-become-pass`
 
 Tarkista että Caddy-palvelu on käynnissä:
 
-systemctl status caddy
+`systemctl status caddy`
 
 Avaa verkkosivu selaimessa:
 
