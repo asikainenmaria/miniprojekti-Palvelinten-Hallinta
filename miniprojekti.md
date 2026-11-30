@@ -51,8 +51,8 @@ Projekti on tarkoitettu Debian 13 (Trixie) -järjestelmälle.
 
 Asenna Ansible:
 
-sudo apt update
-sudo apt install ansible -y
+`sudo apt update`
+`sudo apt install ansible -y`
 
 Siirry projektihakemistoon:
 
