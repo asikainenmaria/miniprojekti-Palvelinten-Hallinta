@@ -1,0 +1,4 @@
+:80 {
+    root * /var/www/caddy
+    file_server
+}
