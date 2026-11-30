@@ -53,6 +53,10 @@ Suoritetaan playbook:
 
 - systemctl status caddy
 
+## Testataan ssh yhteydellä:   
+
+- ssh USER@81.27.98.53
+  
 ## Testataan verkkosivu:
 
 http://81.27.98.53/
