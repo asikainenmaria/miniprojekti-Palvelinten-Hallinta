@@ -43,6 +43,26 @@ Ratkaisu on idempotentti, joten playbook voidaan suorittaa useita kertoja ilman 
 - Korjaa rikkoutuneen asennuksen uudelleenajolla
 - Toteutus on idempotentti
 
+## Ajo
+
+Suoritetaan playbook:
+
+- ansible-playbook -i inventory site.yml --ask-become-pass
+
+## Tarkistetaan palvelun tila:
+
+- systemctl status caddy
+
+## Testataan verkkosivu:
+
+http://81.27.98.53/
+
+## Idempotenttisuus
+
+- Suoritetaan playbook jotta saadaan changed=0
+
+- Tämä osoittaa, että ratkaisu on idempotentti eikä tee tarpeettomia muutoksia.
+
 ## lisenssi 
 - GNU General Public License v3.0
 
