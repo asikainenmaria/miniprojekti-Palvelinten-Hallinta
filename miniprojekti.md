@@ -32,16 +32,18 @@ Ratkaisu on idempotentti, joten playbook voidaan suorittaa useita kertoja ilman 
 <img width="183" height="123" alt="Näyttökuva 2026-11-30 kello 14 28 44" src="https://github.com/user-attachments/assets/d9a475d4-0956-4878-b442-103c847c478f" />
 
 
-## Ominaisuudet
+## Projektissa toteutetaan
 
-- Asentaa Caddy-verkkopalvelimen automaattisesti
-- Luo verkkosivun hakemiston
-- Kopioi HTML-sivun palvelimelle
-- Luo Caddyn asetustiedoston
-- Käynnistää palvelun
-- Ottaa palvelun käyttöön käynnistyksen yhteydessä
-- Korjaa rikkoutuneen asennuksen uudelleenajolla
-- Toteutus on idempotentti
+- Caddy-verkkopalvelimen automaattinen asennus Ansiblella
+- Caddyn asetustiedoston (Caddyfile) käyttöönotto
+- Verkkosivun juurihakemiston luominen
+- HTML-sivun kopiointi palvelimelle
+- Verkkopalvelimen automaattinen käynnistäminen
+- Palvelun automaattinen käynnistyminen järjestelmän käynnistyessä
+- Palvelun toiminnan testaus selaimella ja curl-komennolla
+- Idempotentin konfiguraation toteuttaminen Ansiblella
+- Rikkoutuneen palvelun automaattinen palauttaminen playbookin avulla
+- Infrastruktuurin hallinta koodina (Infrastructure as Code)
 
 ## Ajo
 
