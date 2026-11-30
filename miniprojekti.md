@@ -8,7 +8,7 @@ Tämä projekti asentaa ja konfiguroi toimivan Caddy-verkkopalvelimen Debian 13 
 ## Tekijät
 
 - Maria Asikainen
-- Roni XXXXX
+- Roni Helin
 
 ## Projektin tarkoitus
 
