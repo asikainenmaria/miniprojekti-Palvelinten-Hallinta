@@ -3,7 +3,7 @@
 
 Tämä projekti asentaa ja konfiguroi toimivan Caddy-verkkopalvelimen Debian 13 (Trixie) -palvelimelle Ansiblea käyttäen.
 
-<img width="1656" height="688" alt="image" src="https://github.com/user-attachments/assets/2825bcaf-ab40-4a7f-a691-76abfb222c23" />
+<img width="1650" height="538" alt="image" src="https://github.com/user-attachments/assets/4a120394-c186-43ac-8cda-8e8a074f4ae7" />
 
 
 ## Tekijät
