@@ -61,7 +61,7 @@ Suoritetaan playbook:
   
 ## Testataan verkkosivu:
 
-http://81.27.98.53/
+Selaimessa http://81.27.98.53/ TAI curl localhost
 
 ## Idempotentti
 
