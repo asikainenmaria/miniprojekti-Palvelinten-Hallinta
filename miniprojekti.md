@@ -74,7 +74,7 @@ http://PALVELIMEN-IP
   
 ## Toiminnan testaus:
 
-Selaimessa http://81.27.98.53/ TAI curl localhost
+Selaimessa http://IP-OSOITE/ TAI curl localhost
 
 ## Idempotenttisuus
 
