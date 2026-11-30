@@ -57,7 +57,7 @@ Suoritetaan playbook:
 
 http://81.27.98.53/
 
-## Idempotenttisuus
+## Idempotentti
 
 - Suoritetaan playbook jotta saadaan changed=0
 
