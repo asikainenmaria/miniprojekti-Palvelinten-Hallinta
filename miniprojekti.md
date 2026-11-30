@@ -57,7 +57,7 @@ Asenna Ansible:
 
 ## Kloonaa repository Debianille
 
-`git clone https://github.com/NIMI/miniprojekti-Palvelinten-Hallinta-Tero-Karvinen.git`
+`git clone https://github.com/NIMI/miniprojekti-Palvelinten-Hallinta.git`
 
 ## Siirry kansioon
 
