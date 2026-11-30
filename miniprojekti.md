@@ -3,7 +3,7 @@
 
 Tämä projekti asentaa ja konfiguroi toimivan Caddy-verkkopalvelimen Debian 13 (Trixie) -palvelimelle Ansiblea käyttäen.
 
-<img width="861" height="406" alt="Näyttökuva 2026-11-30 kello 15 05 31" src="https://github.com/user-attachments/assets/f0766f1a-0e15-4191-8cfc-f3a1040355f3" />
+<img width="1656" height="688" alt="image" src="https://github.com/user-attachments/assets/2825bcaf-ab40-4a7f-a691-76abfb222c23" />
 
 
 ## Tekijät
@@ -42,18 +42,33 @@ Ratkaisu on idempotentti, joten playbook voidaan suorittaa useita kertoja ilman 
 
 ## Projektin rakenne
 
-<img width="183" height="123" alt="Näyttökuva 2026-11-30 kello 14 28 44" src="https://github.com/user-attachments/assets/d9a475d4-0956-4878-b442-103c847c478f" />
-
+jotain
 
 ## Käyttöönotto
 
-Suoritetaan playbook:
+Projekti on tarkoitettu Debian 13 (Trixie) -järjestelmälle.
 
-- ansible-playbook -i inventory site.yml --ask-become-pass
+Asenna Ansible:
 
-## Tarkistetaan palvelun tila:
+sudo apt update
+sudo apt install ansible -y
 
-- systemctl status caddy
+Siirry projektihakemistoon:
+
+cd caddy-miniprojekti
+
+Suorita playbook:
+
+ansible-playbook -i inventory site.yml --ask-become-pass
+
+Tarkista että Caddy-palvelu on käynnissä:
+
+systemctl status caddy
+
+Avaa verkkosivu selaimessa:
+
+http://PALVELIMEN-IP
+
   
 ## Toiminnan testaus:
 
