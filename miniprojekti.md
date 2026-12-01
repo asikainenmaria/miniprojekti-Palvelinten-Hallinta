@@ -1,7 +1,7 @@
 
 # Caddy-verkkopalvelimen automaattinen käyttöönotto Ansiblella
 
-Tämä projekti asentaa ja konfiguroi toimivan Caddy-verkkopalvelimen Debian 13 (Trixie) -palvelimelle Ansiblea käyttäen.
+Projekti automatisoi Caddy-verkkopalvelimen asennuksen ja konfiguroinnin Debian 13 -palvelimelle yhdellä komennolla.
 
 <img width="1650" height="538" alt="image" src="https://github.com/user-attachments/assets/4a120394-c186-43ac-8cda-8e8a074f4ae7" />
 
