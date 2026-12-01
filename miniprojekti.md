@@ -61,7 +61,7 @@ Asenna Ansible:
 
 ## Siirry kansioon
 
-`cd miniprojekti-Palvelinten-Hallinta-Tero-Karvinen`
+`cd miniprojekti-Palvelinten-Hallinta`
 
 Suorita playbook:
 
