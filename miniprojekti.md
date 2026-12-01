@@ -82,9 +82,7 @@ Selaimessa http://IP-OSOITE/ TAI curl localhost
 
 ## Idempotenttisuus
 
-- Suoritetaan playbook jotta saadaan changed=0
-
-- Tämä osoittaa, että ratkaisu on idempotentti eikä tee tarpeettomia muutoksia.
+Playbook suoritettiin uudelleen onnistuneen asennuksen jälkeen. Toisella ajokerralla Ansible raportoi changed=0, mikä osoittaa ratkaisun olevan idempotentti eikä tarpeettomia muutoksia tehty järjestelmään.
 
 ## Yhteenveto
 
