@@ -47,13 +47,17 @@ Ratkaisu on idempotentti, joten playbook voidaan suorittaa useita kertoja ilman 
 
 ## Käyttöönotto
 
-Projekti on tarkoitettu Debian 13 (Trixie) -järjestelmälle.
+Projekti on testattu Debian 13 (Trixie) -järjestelmässä. Käyttäjällä tulee olla sudo-oikeudet ohjelmien asentamista varten.
 
 Asenna Ansible:
 
 `sudo apt update`  
-
 `sudo apt install ansible -y`
+
+ja Git:
+
+`sudo apt update`
+`sudo apt install ansible git -y`
 
 Kloonaa repository Debianille:
 
