@@ -29,7 +29,6 @@ Ratkaisu on idempotentti, joten playbook voidaan suorittaa useita kertoja ilman 
 - Palvelun toiminnan testaus selaimella ja curl-komennolla
 - Idempotentin konfiguraation toteuttaminen Ansiblella
 - Rikkoutuneen palvelun automaattinen palauttaminen playbookin avulla
-- Infrastruktuurin hallinta koodina (Infrastructure as Code)
 
 ## Käytetyt teknologiat:
 
