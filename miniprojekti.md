@@ -55,11 +55,11 @@ Asenna Ansible:
 
 `sudo apt install ansible -y`
 
-## Kloonaa repository Debianille
+Kloonaa repository Debianille:
 
 `git clone https://github.com/asikainenmaria/miniprojekti-Palvelinten-Hallinta.git`
 
-## Siirry kansioon
+Siirry kansioon:
 
 `cd miniprojekti-Palvelinten-Hallinta`
 
